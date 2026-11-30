@@ -17,15 +17,15 @@
 
 <br/>
 
-<a href="https://share.google/pp3ur8iwZDaXV5PVz">
+<a href="https://share.google/da4hJH1dRwJbebyse">
   <img src="https://img.shields.io/badge/📥_GET_TOOL-461220?style=for-the-badge&logo=github&logoColor=white&labelColor=300C16" alt="Get Tool" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/pp3ur8iwZDaXV5PVz">
+<a href="https://share.google/da4hJH1dRwJbebyse">
   <img src="https://img.shields.io/badge/📚_HOW_IT_WORKS-8C2F39?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=68232A" alt="How It Works" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/pp3ur8iwZDaXV5PVz">
+<a href="https://share.google/da4hJH1dRwJbebyse">
   <img src="https://img.shields.io/badge/📖_STUDY_GUIDE-B23A48?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=852A35" alt="Study Guide" height="45"/>
 </a>
 
@@ -146,13 +146,13 @@ Found a bug? Want a new study feature (flashcards, spaced repetition)?
 
 <div align="center">
 
-<a href="https://share.google/pp3ur8iwZDaXV5PVz">
+<a href="https://share.google/da4hJH1dRwJbebyse">
   <img src="https://img.shields.io/badge/💬_Join_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/pp3ur8iwZDaXV5PVz">
+<a href="https://share.google/da4hJH1dRwJbebyse">
   <img src="https://img.shields.io/badge/🐞_Report_Issue-461220?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/pp3ur8iwZDaXV5PVz">
+<a href="https://share.google/da4hJH1dRwJbebyse">
   <img src="https://img.shields.io/badge/⭐_Star_Repo-B23A48?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
 
